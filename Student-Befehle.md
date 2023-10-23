@@ -1,5 +1,5 @@
 ## Warteschlangen
-- Alle verfügbaren anzeigen: `/queue list`
+- Alle verfügbaren Warteschlangen auf einem Server anzeigen: `/queue list`
 - Infos einer Warteschlange anzeigen: `/queue info <queue>`
 - Queue Beitreten: `/queue join <queue>`
 - Queue verlassen: `/queue leave <queue>`
