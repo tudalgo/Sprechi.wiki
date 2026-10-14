@@ -1,1 +1,1 @@
-Welcome to the Rubot2 wiki!
+Willkommen zum Sprechi-Wiki!
